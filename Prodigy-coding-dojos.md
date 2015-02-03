@@ -30,3 +30,11 @@ This site is dedicated to the regular coding dojos of Prodigy team.
     * Forked from [github](https://github.com/functional-koans/clojure-koans)
     * ```lein koan run``` starts koans in "interactive mode", and print any test failures. If you edit the corresponding clojure source file, the tests are automatically re-evaluated.
     * You can use vim ([clojure plugin](https://github.com/guns/vim-clojure-static)) or IntelliJ IDEA (with [cursive plugin](https://cursiveclojure.com/userguide/)) for source files editing.
+
+## "Head and Tail" dojo
+  * For sequence ```S``` count the number of subsequent pairs of ```:h``` elements. 
+     For example for sequence ```[:t :h :h :h :t :h :h]``` the result is ```3```.
+  * project skeleton taken from clojure koans -> you can run the "interactive tests" via ```lein koan run```
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj)
+    * [recursive solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L26)
+    * [solution leveraging the ```reduce``` function](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L16)

@@ -38,3 +38,7 @@ This site is dedicated to the regular coding dojos of Prodigy team.
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj)
     * [recursive solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L26)
     * [solution leveraging the ```reduce``` function](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L16)
+
+## Word Wrap Dojo
+  * [reference solution](http://thecleancoder.blogspot.cz/2010/10/craftsman-62-dark-path.html)
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/WordWrapDojo/src/main/java/Wrapper.java)

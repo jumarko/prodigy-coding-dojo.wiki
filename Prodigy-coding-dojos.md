@@ -40,5 +40,8 @@ This site is dedicated to the regular coding dojos of Prodigy team.
     * [solution leveraging the ```reduce``` function](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L16)
 
 ## Word Wrap Dojo
+  * Write a function named ```wrap``` that takes two arguments, a string, and a column number.
+    The function returns the string, but with line breaks inserted at just the right places to make sure that no line is longer than the column number.
+    You try to break lines at word boundaries.
   * [reference solution](http://thecleancoder.blogspot.cz/2010/10/craftsman-62-dark-path.html)
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/WordWrapDojo/src/main/java/Wrapper.java)

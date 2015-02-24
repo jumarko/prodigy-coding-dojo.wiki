@@ -1,0 +1,47 @@
+This site is dedicated to the regular coding dojos of Prodigy team.
+
+## Bowling Game Kata (Java)
+  * Created by Uncle Bob: 
+    * http://butunclebob.com/ArticleS.UncleBob.TheBowlingGameKata
+    * [Powerpoint Presentation](http://butunclebob.com/files/downloads/Bowling%20Game%20Kata.ppt) - step-by-step tutorial
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/BowlingGameDojo/src)
+
+## Fun Sort Dojo aka "Schwartz transformation" (Java 7, Java 8, Clojure)
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/FunSortDojo/src) - former version in Java 7, now in Java 8
+  * [Clojure source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/FunSortDojo/src/main/clojure/fun_sort.clj)
+
+## Clojure Introduction & Clojure Koans
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/clojure-koans/src/koans)
+  * Introduction to language (LISP & Clojure)
+    * S-expressions (symbolic expression) - Shkodran's grammar :)
+      * ```S-expr := Comp | Atom```
+      * ```Comp   := (S-expr) | [S-expr] | {S-expr S-expr} | #{S-expr}``` - Examples: ```'(1 2 3)``` (list), ```[1 2 3]``` (vector), ```{:name Bryan :age 33}``` (map), ```#{1 2 3}``` (set)
+      * ```Atom := Keyword | Symbol | Number``` - Examples: ```:test-keyword```, ```test-symbol```, ```1.23```
+    * Boolean - false (false & nil), true (everything else)
+    * Clojure equality
+      * = (like java equals but works for nill, numbers & collections in type-independent manner)
+      * [clojure documentation](https://clojuredocs.org/clojure.core/=)
+    * Sequences - common functions like first, rest, cons, conj, peek, pop (cons and conj works differently on lists and vectors)
+  * Leiningen
+    * Maven++ for Clojure (built on top of Maven)
+    * Separate application - check leiningen.org for installation instructions
+  * [Clojure Koans](http://clojurekoans.com/)
+    * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/clojure-koans/src/koans)
+    * Forked from [github](https://github.com/functional-koans/clojure-koans)
+    * ```lein koan run``` starts koans in "interactive mode", and print any test failures. If you edit the corresponding clojure source file, the tests are automatically re-evaluated.
+    * You can use vim ([clojure plugin](https://github.com/guns/vim-clojure-static)) or IntelliJ IDEA (with [cursive plugin](https://cursiveclojure.com/userguide/)) for source files editing.
+
+## "Head and Tail" dojo
+  * For sequence ```S``` count the number of subsequent pairs of ```:h``` elements. 
+     For example for sequence ```[:t :h :h :h :t :h :h]``` the result is ```3```.
+  * project skeleton taken from clojure koans -> you can run the "interactive tests" via ```lein koan run```
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj)
+    * [recursive solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L26)
+    * [solution leveraging the ```reduce``` function](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L16)
+
+## Word Wrap Dojo
+  * Write a function named ```wrap``` that takes two arguments, a string, and a column number.
+    The function returns the string, but with line breaks inserted at just the right places to make sure that no line is longer than the column number.
+    You try to break lines at word boundaries.
+  * [reference solution](http://thecleancoder.blogspot.cz/2010/10/craftsman-62-dark-path.html)
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/WordWrapDojo/src/main/java/Wrapper.java)

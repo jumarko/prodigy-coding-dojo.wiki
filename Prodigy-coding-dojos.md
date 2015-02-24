@@ -1,4 +1,5 @@
-This site is dedicated to the regular coding dojos of Prodigy team.
+This page is dedicated to the regular coding dojos of Prodigy team.
+The Dojos are in chronological order, starting from the oldest one.
 
 ## Bowling Game Kata (Java)
   * Created by Uncle Bob: 

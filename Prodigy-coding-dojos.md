@@ -6,9 +6,11 @@ This site is dedicated to the regular coding dojos of Prodigy team.
     * [Powerpoint Presentation](http://butunclebob.com/files/downloads/Bowling%20Game%20Kata.ppt) - step-by-step tutorial
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/BowlingGameDojo/src)
 
+
 ## Fun Sort Dojo aka "Schwartz transformation" (Java 7, Java 8, Clojure)
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/FunSortDojo/src) - former version in Java 7, now in Java 8
   * [Clojure source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/FunSortDojo/src/main/clojure/fun_sort.clj)
+
 
 ## Clojure Introduction & Clojure Koans
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/tree/master/clojure-koans/src/koans)
@@ -31,6 +33,7 @@ This site is dedicated to the regular coding dojos of Prodigy team.
     * ```lein koan run``` starts koans in "interactive mode", and print any test failures. If you edit the corresponding clojure source file, the tests are automatically re-evaluated.
     * You can use vim ([clojure plugin](https://github.com/guns/vim-clojure-static)) or IntelliJ IDEA (with [cursive plugin](https://cursiveclojure.com/userguide/)) for source files editing.
 
+
 ## "Head and Tail" dojo
   * For sequence ```S``` count the number of subsequent pairs of ```:h``` elements. 
      For example for sequence ```[:t :h :h :h :t :h :h]``` the result is ```3```.
@@ -39,9 +42,17 @@ This site is dedicated to the regular coding dojos of Prodigy team.
     * [recursive solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L26)
     * [solution leveraging the ```reduce``` function](https://github.com/jumarko/prodigy-coding-dojo/blob/master/HeadAndTailDojo/src/koans/01_head-tail.clj#L16)
 
+
 ## Word Wrap Dojo
   * Write a function named ```wrap``` that takes two arguments, a string, and a column number.
     The function returns the string, but with line breaks inserted at just the right places to make sure that no line is longer than the column number.
     You try to break lines at word boundaries.
-  * [reference solution](http://thecleancoder.blogspot.cz/2010/10/craftsman-62-dark-path.html)
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/WordWrapDojo/src/main/java/Wrapper.java)
+  * [reference solution](http://thecleancoder.blogspot.cz/2010/10/craftsman-62-dark-path.html)
+
+
+## Prime Factors Dojo
+  * Write a class named “PrimeFactors” that has one static method: generate.
+The generate method takes an integer argument and returns a List<Integer>.  That list contains the prime factors in numerical sequence.
+  * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/PrimeFactorsDojo/src/main/java/primefactors/PrimeFactors.java)
+  * [reference solution](http://butunclebob.com/ArticleS.UncleBob.ThePrimeFactorsKata)

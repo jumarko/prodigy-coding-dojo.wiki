@@ -57,3 +57,8 @@ The Dojos are in chronological order, starting from the oldest one.
 The generate method takes an integer argument and returns a List<Integer>.  That list contains the prime factors in numerical sequence.
   * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/PrimeFactorsDojo/src/main/java/primefactors/PrimeFactors.java)
   * [reference solution](http://butunclebob.com/ArticleS.UncleBob.ThePrimeFactorsKata)
+
+
+## Knapsack Dojo
+  * Write an algorithm to solve [Knapsack problem](http://en.wikipedia.org/wiki/Knapsack_problem)
+  * [Greedy algorithm implementation](https://github.com/jumarko/prodigy-coding-dojo/blob/master/KnapsackDojo/src/main/java/com/gooddata/knapsack/GreedyKnapsack.java)

@@ -62,3 +62,10 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 ## Knapsack Dojo
   * Write an algorithm to solve [Knapsack problem](http://en.wikipedia.org/wiki/Knapsack_problem)
   * [Greedy algorithm implementation](https://github.com/jumarko/prodigy-coding-dojo/blob/master/KnapsackDojo/src/main/java/com/gooddata/knapsack/GreedyKnapsack.java)
+  * [Genetic algorithm implementation](https://github.com/jumarko/prodigy-coding-dojo/blob/master/KnapsackDojo/src/main/java/com/gooddata/knapsack/GeneticKnapsack.java)
+
+
+
+## String Calculator Dojo
+* Create a simple string calculator with method ```int add(String numbers)``` which produces the sum of numbers separated by given separator. More info at http://osherove.com/tdd-kata-1/
+* [StringCalculator source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/StringCalculatorDojo/src/main/java/StringCalculator.java)

@@ -69,3 +69,8 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 ## String Calculator Dojo
 * Create a simple string calculator with method ```int add(String numbers)``` which produces the sum of numbers separated by given separator. More info at http://osherove.com/tdd-kata-1/
 * [StringCalculator source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/StringCalculatorDojo/src/main/java/StringCalculator.java)
+
+
+## Game of Life Dojo
+* Calculate a next generation of [Conway's Game of Life](http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) given any starting configuration (first generation)
+* [GameOfLife java source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/game-of-life-java/src/main/java/GameOfLife.java)

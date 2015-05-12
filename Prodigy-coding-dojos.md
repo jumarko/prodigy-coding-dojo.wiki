@@ -74,3 +74,6 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 ## Game of Life Dojo
 * Calculate a next generation of [Conway's Game of Life](http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) given any starting configuration (first generation)
 * [GameOfLife java source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/game-of-life-java/src/main/java/GameOfLife.java)
+* __Clojure__: 
+  * [our solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/game-of-life/src/game_of_life/core.clj)
+  * [reference solution](http://blog.kolman.cz/2015/01/game-of-life-v-clojure.html)

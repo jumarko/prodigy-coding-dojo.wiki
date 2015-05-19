@@ -77,3 +77,8 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 * __Clojure__: 
   * [our solution](https://github.com/jumarko/prodigy-coding-dojo/blob/master/game-of-life/src/game_of_life/core.clj)
   * [reference solution](http://blog.kolman.cz/2015/01/game-of-life-v-clojure.html)
+
+
+## Data Munging dojo
+* http://codekata.com/kata/kata04-data-munging/
+* Part I - [smallest spread](https://github.com/jumarko/prodigy-coding-dojo/blob/master/DataMungingDojo/src/main/java/Temperature.java#L23)

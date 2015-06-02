@@ -82,3 +82,9 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 ## Data Munging dojo
 * http://codekata.com/kata/kata04-data-munging/
 * Part I - [smallest spread](https://github.com/jumarko/prodigy-coding-dojo/blob/master/DataMungingDojo/src/main/java/Temperature.java#L23)
+
+
+## Spring XD - analytics dashboard (twitter)
+* [analytics-dashboard module](https://github.com/jumarko/prodigy-coding-dojo/tree/master/analytics-dashboard)
+  * detailed info in README.md, useful links in [resources](https://github.com/jumarko/prodigy-coding-dojo/blob/master/analytics-dashboard/README.md#resources) section
+* copied from [spring-xd-samples](https://github.com/spring-projects/spring-xd-samples)

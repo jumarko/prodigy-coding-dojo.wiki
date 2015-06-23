@@ -91,6 +91,7 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 
 ## React JS - Getting Started & Concepts
 * https://scotch.io/tutorials/learning-react-getting-started-and-concepts
+  * Don't forget to download [latest starter kit](https://facebook.github.io/react/downloads/react-0.13.3.zip) - otherwise you'll get an error that React.render function doesn't exist
 * [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/reactjs-getting-started-and-concepts/index.html)
 * React resources
   * http://www.quora.com/Where-can-I-find-the-best-React-js-tutorial-PDF

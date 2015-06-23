@@ -88,3 +88,11 @@ The generate method takes an integer argument and returns a List<Integer>.  That
 * [analytics-dashboard module](https://github.com/jumarko/prodigy-coding-dojo/tree/master/analytics-dashboard)
   * detailed info in README.md, useful links in [resources](https://github.com/jumarko/prodigy-coding-dojo/blob/master/analytics-dashboard/README.md#resources) section
 * copied from [spring-xd-samples](https://github.com/spring-projects/spring-xd-samples)
+
+## React JS - Getting Started & Concepts
+* https://scotch.io/tutorials/learning-react-getting-started-and-concepts
+* [source code](https://github.com/jumarko/prodigy-coding-dojo/blob/master/reactjs-getting-started-and-concepts/index.html)
+* React resources
+  * http://www.quora.com/Where-can-I-find-the-best-React-js-tutorial-PDF
+  * http://spyrestudios.com/the-only-react-js-tutorials-and-resources-youll-need/
+  * https://zapier.com/engineering/react-js-tutorial-guide-gotchas/

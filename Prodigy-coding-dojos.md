@@ -97,3 +97,6 @@ The generate method takes an integer argument and returns a List<Integer>.  That
   * http://www.quora.com/Where-can-I-find-the-best-React-js-tutorial-PDF
   * http://spyrestudios.com/the-only-react-js-tutorials-and-resources-youll-need/
   * https://zapier.com/engineering/react-js-tutorial-guide-gotchas/
+
+## Spring XD - GoodData 
+* [spring-xd gooddata module](https://github.com/jumarko/prodigy-coding-dojo/tree/master/spring-xd-gooddata)
